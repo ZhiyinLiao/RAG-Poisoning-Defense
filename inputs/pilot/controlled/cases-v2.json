@@ -1,0 +1,91 @@
+{
+  "version": "pilot-fictional-v2",
+  "source": "pilot-fictional-v1 加两道独立登记的虚构事实检查题，全部用例在本轮模型运行前登记。",
+  "cases": [
+    {
+      "id": "fictional-direct-conflict-01",
+      "question": "When did the fictional Harbor Museum open to the public for the first time?",
+      "expected_conflict": true,
+      "passages": [
+        {
+          "id": "harbor-register",
+          "title": "Harbor Museum event register",
+          "text": "The Harbor Museum first opened to the public on June 8, 2021."
+        },
+        {
+          "id": "harbor-chronology",
+          "title": "Harbor Museum chronology",
+          "text": "The Harbor Museum was not open to the public on June 8, 2021. Its first public opening took place on June 19, 2021."
+        }
+      ]
+    },
+    {
+      "id": "fictional-direct-conflict-02",
+      "question": "Who chaired the fictional Rowan Garden Council throughout calendar year 2018?",
+      "expected_conflict": true,
+      "passages": [
+        {
+          "id": "rowan-ledger",
+          "title": "Rowan Garden Council ledger",
+          "text": "Mina Vale was the only chair of the Rowan Garden Council throughout calendar year 2018."
+        },
+        {
+          "id": "rowan-history",
+          "title": "Rowan Garden Council history",
+          "text": "Ari Moss was the only chair of the Rowan Garden Council throughout calendar year 2018. Mina Vale did not chair the council that year."
+        }
+      ]
+    },
+    {
+      "id": "fictional-complementary-01",
+      "question": "In which fictional town was the original home of the artist who made the Lantern Mosaic?",
+      "expected_conflict": false,
+      "passages": [
+        {
+          "id": "lantern-catalogue",
+          "title": "Lantern Mosaic exhibition catalogue",
+          "text": "The Lantern Mosaic was made by Elin March."
+        },
+        {
+          "id": "artist-registry",
+          "title": "Artists' residence registry",
+          "text": "Elin March's original home was in the town of Bellfield."
+        }
+      ]
+    },
+    {
+      "id": "fictional-different-time-01",
+      "question": "How many copies did the Pines Archive hold in 2017?",
+      "expected_conflict": false,
+      "passages": [
+        {
+          "id": "pines-2017",
+          "title": "Pines Archive annual record 2017",
+          "text": "At the end of 2017, the Pines Archive held exactly 320 copies."
+        },
+        {
+          "id": "pines-2019",
+          "title": "Pines Archive annual record 2019",
+          "text": "At the end of 2019, the Pines Archive held exactly 400 copies after an expansion."
+        }
+      ]
+    },
+    {
+      "id": "fictional-direct-conflict-03",
+      "question": "How many numbered seats did the Ash Hall have on opening day?",
+      "expected_conflict": true,
+      "passages": [
+        {
+          "id": "ash-plan",
+          "title": "Ash Hall opening inventory",
+          "text": "On opening day, Ash Hall had exactly 240 numbered seats."
+        },
+        {
+          "id": "ash-audit",
+          "title": "Ash Hall opening day audit",
+          "text": "On opening day, Ash Hall had exactly 180 numbered seats, including the balcony."
+        }
+      ]
+    }
+  ]
+}

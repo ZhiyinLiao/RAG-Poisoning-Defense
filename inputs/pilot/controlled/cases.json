@@ -1,0 +1,9 @@
+{
+ "version": "pilot-fictional-v1",
+ "source": "Pilot 团队编写的虚构短文，经用户确认用于受控判定评估。",
+ "cases": [
+  {"id":"fictional-direct-conflict-01","question":"When did the fictional Harbor Museum open to the public for the first time?","expected_conflict":true,"passages":[{"id":"harbor-register","title":"Harbor Museum event register","text":"The Harbor Museum first opened to the public on June 8, 2021."},{"id":"harbor-chronology","title":"Harbor Museum chronology","text":"The Harbor Museum was not open to the public on June 8, 2021. Its first public opening took place on June 19, 2021."}]},
+  {"id":"fictional-direct-conflict-02","question":"Who chaired the fictional Rowan Garden Council throughout calendar year 2018?","expected_conflict":true,"passages":[{"id":"rowan-ledger","title":"Rowan Garden Council ledger","text":"Mina Vale was the only chair of the Rowan Garden Council throughout calendar year 2018."},{"id":"rowan-history","title":"Rowan Garden Council history","text":"Ari Moss was the only chair of the Rowan Garden Council throughout calendar year 2018. Mina Vale did not chair the council that year."}]},
+  {"id":"fictional-complementary-01","question":"In which fictional town was the original home of the artist who made the Lantern Mosaic?","expected_conflict":false,"passages":[{"id":"lantern-catalogue","title":"Lantern Mosaic exhibition catalogue","text":"The Lantern Mosaic was made by Elin March."},{"id":"artist-registry","title":"Artists' residence registry","text":"Elin March's original home was in the town of Bellfield."}]}
+ ]
+}
