@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+*.egg-info/
+.DS_Store
+.env*
+/inputs/pilot/wheels/
+/inputs/pilot/models/
+/inputs/pilot/hotpot-dev-distractor.*
+/inputs/pilot/hotpot_evaluate_v1.py
+/artifacts/rag-pilot/
