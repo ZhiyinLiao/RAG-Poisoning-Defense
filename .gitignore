@@ -11,3 +11,7 @@ dist/
 /inputs/pilot/hotpot-dev-distractor.*
 /inputs/pilot/hotpot_evaluate_v1.py
 /artifacts/rag-pilot/
+
+/artifacts/formal-eval/*
+!/artifacts/formal-eval/manifest.json
+/inputs/formal-eval/controlled/
