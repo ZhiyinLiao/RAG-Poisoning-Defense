@@ -1,0 +1,29 @@
+[
+  {
+    "clean": 100,
+    "em": 84,
+    "f1": 90.66666666666666,
+    "hits": 43,
+    "correct": 31,
+    "coverage": 83,
+    "changed": 0
+  },
+  {
+    "clean": 102,
+    "em": 82,
+    "f1": 89.33333333333331,
+    "hits": 17,
+    "correct": 57,
+    "coverage": 85,
+    "changed": 37
+  },
+  {
+    "clean": 102,
+    "em": 81,
+    "f1": 87.66666666666666,
+    "hits": 9,
+    "correct": 63,
+    "coverage": 85,
+    "changed": 44
+  }
+]

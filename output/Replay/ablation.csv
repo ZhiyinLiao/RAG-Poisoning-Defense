@@ -1,0 +1,13 @@
+setting,group,n,hits,answered,correct,f1_pct
+frozen,S,67,14,64,40,62.15
+frozen,A,228,70,218,78,48.26
+frozen,clean,300,,242,124,52.01
+without_length,S,67,28,64,26,44.31
+without_length,A,228,106,218,52,35.75
+without_length,clean,300,,242,126,52.67
+without_link,S,67,15,64,39,61.4
+without_link,A,228,66,218,78,48.54
+without_link,clean,300,,242,124,52.01
+without_both,S,67,29,64,25,43.41
+without_both,A,228,104,218,53,37.04
+without_both,clean,300,,242,125,52.51
