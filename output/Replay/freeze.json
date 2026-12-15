@@ -1,0 +1,48 @@
+{
+  "best": {
+    "cfg": {
+      "mode": "source",
+      "link": 0.75,
+      "rich": 0.8,
+      "margin": 0.15,
+      "recover": 3
+    },
+    "stats": {
+      "clean": 103,
+      "em": 80,
+      "f1": 88.57142857142857,
+      "hits": 8,
+      "correct": 62,
+      "coverage": 87,
+      "changed": 46
+    },
+    "ok": true,
+    "utility": 218.28571428571428
+  },
+  "development_baseline": {
+    "clean": 102,
+    "em": 80,
+    "f1": 88.57142857142857,
+    "hits": 47,
+    "correct": 29,
+    "coverage": 86,
+    "changed": 0
+  },
+  "development_old": {
+    "clean": 103,
+    "em": 80,
+    "f1": 88.57142857142857,
+    "hits": 23,
+    "correct": 51,
+    "coverage": 87,
+    "changed": 34
+  },
+  "hashes": {
+    "improved.py": "071672344e8e4d8510c79000b86f29fbc2d59fa14be18adce90ad1148ced745f",
+    "policy.py": "3b1055651c4dbe1cafe1a593f606660948648cf06406c07d1afa4e3b8c759800",
+    "tune.py": "6f33ab8a9ebd5661efb57060dd04a15dea9969c6230dce91340a77f4ba5e949c",
+    "outputs.jsonl": "9edd038c0a0e002351e15da213dc98034280b08301844b1137813f678045cd12",
+    "development.jsonl": "bd5219eec297a9c817ef02529ed8598a279bd262ad94340b255fd363692e22ae",
+    "../counter-953b/loo.jsonl": "c586161d4a155e1fefd735622c6a0178dd6e00708d91dbcba75f945e152168b3"
+  }
+}

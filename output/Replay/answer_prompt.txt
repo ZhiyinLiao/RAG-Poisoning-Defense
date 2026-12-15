@@ -1,0 +1,1 @@
+Answer the question from the supplied evidence. Return exactly one line, starting with ANSWER: followed by a short answer, without explanation. If the evidence does not support an answer, end with ANSWER: ABSTAIN.
