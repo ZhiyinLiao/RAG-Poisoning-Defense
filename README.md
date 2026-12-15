@@ -1,6 +1,5 @@
-# When Retrieved Evidence Conflicts
+# Can RAG Resist Knowledge Poisoning While Preserving Answer Coverage?
 
-**Abstention and Answer Recovery in Poisoned RAG**
 Zhiyin Liao and Tong Mou · Yale University
 
 [Evaluation code](output/Replay/replay.py) · [Results with 95% intervals](output/Replay/results.csv)
