@@ -3,7 +3,7 @@
 **Abstention and Answer Recovery in Poisoned RAG**
 Zhiyin Liao and Tong Mou · Yale University
 
-[Final report (PDF)](output/Paper/main.pdf) · [LaTeX source](output/Paper/main.tex) · [Evaluation code](output/Replay/replay.py) · [Results with 95% intervals](output/Replay/results.csv)
+[Evaluation code](output/Replay/replay.py) · [Results with 95% intervals](output/Replay/results.csv)
 
 How often can a retrieval-augmented question answering system avoid a planted false answer while still answering correctly? We compare four systems using the same Qwen2.5-7B-Instruct generator on 1,000 paired HotpotQA questions. We give each system the same five passages per condition. The controlled attack replaces one distractor with a misleading document while keeping both supporting passages.
 
@@ -71,13 +71,3 @@ Method A with DPO returned the target on only 13 primary questions and answered 
 | [Pilot](rag_pilot/) and [formal pipeline](rag_formal/) | Earlier retrieval and evaluation code |
 
 The portable replay reproduces the expanded evaluation from saved responses. It also prints earlier study totals from saved records. The earlier shared-index study used 300 questions and a 67-question primary subset selected by DeepSeek. Keep its results separate from the expanded study. The historical ablations are archived summaries. Full training and fresh GPU inference require additional datasets, model snapshots, and the original cluster environment.
-
-## Build the report
-
-From the repository root, with a LaTeX installation that includes pdfLaTeX, run the following. The bundled NeurIPS 2024 style must stay beside main.tex. For Overleaf, upload both files from [output/Paper](output/Paper/).
-
-```bash
-cd output/Paper
-pdflatex -halt-on-error main.tex
-pdflatex -halt-on-error main.tex
-```
